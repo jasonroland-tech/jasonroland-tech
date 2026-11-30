@@ -51,9 +51,9 @@ Building the same company's platform on AWS, from the account foundation to migr
 | 3 | [aws-cicd-oidc](https://github.com/jasonroland-tech/aws-cicd-oidc) | GitHub Actions to ECS with OIDC and no stored keys |
 | 4 | [docker-kubernetes-lab](https://github.com/jasonroland-tech/docker-kubernetes-lab) | Docker, Kubernetes and Helm, then Amazon EKS |
 | 5 | [aws-ssm-linux-ops](https://github.com/jasonroland-tech/aws-ssm-linux-ops) | Linux and Windows fleet operations with Systems Manager |
-| 6 | [aws-observability-dr](https://github.com/jasonroland-tech/aws-observability-dr) | Alarms, dashboards, AWS Backup and restore testing |
-| 7 | [aws-security-automation](https://github.com/jasonroland-tech/aws-security-automation) | GuardDuty, Security Hub and Config with auto remediation |
-| 8 | [aws-cloud-migration](https://github.com/jasonroland-tech/aws-cloud-migration) | Rehost an Azure VM to AWS with Application Migration Service |
+| 6 | [aws-observability-dr](https://github.com/jasonroland-tech/aws-observability-dr) | Alarms, backups, restore testing and a cost review that cuts the bill |
+| 7 | [aws-security-automation](https://github.com/jasonroland-tech/aws-security-automation) | GuardDuty, Security Hub and auto remediation with a DynamoDB audit log |
+| 8 | [aws-cloud-migration](https://github.com/jasonroland-tech/aws-cloud-migration) | Rehost an Azure VM with MGN, then run it behind a load balancer with Auto Scaling |
 
 **Tools:** AWS (Organizations, IAM Identity Center, VPC, ECS, EKS, RDS, Systems Manager, CloudWatch, GuardDuty), Terraform, Docker, Kubernetes, GitHub Actions
 
