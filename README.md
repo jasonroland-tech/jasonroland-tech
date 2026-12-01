@@ -42,11 +42,11 @@ A fictional healthcare company, built from an on premises domain to cloud identi
 
 ### Lakeview Health cloud engineering series
 
-Building the same company's platform on AWS, from the account foundation to migration. *In progress: each project gets screenshots and results as it's built.*
+Building the same company's platform on AWS, from the account foundation to migration. *In progress: ✅ marks a project that is built and tested, with screenshots and results.*
 
 | # | Project | Focus |
 | --- | --- | --- |
-| 1 | [aws-landing-zone](https://github.com/jasonroland-tech/aws-landing-zone) | Organizations, SCPs, org CloudTrail and Okta sign in, in Terraform |
+| 1 | [aws-landing-zone](https://github.com/jasonroland-tech/aws-landing-zone) ✅ | Organizations, SCPs, org CloudTrail and Okta sign in, in Terraform |
 | 2 | [aws-app-platform](https://github.com/jasonroland-tech/aws-app-platform) | Two AZ VPC, ECS Fargate behind an ALB with WAF, Multi AZ RDS |
 | 3 | [aws-cicd-oidc](https://github.com/jasonroland-tech/aws-cicd-oidc) | GitHub Actions to ECS with OIDC and no stored keys |
 | 4 | [docker-kubernetes-lab](https://github.com/jasonroland-tech/docker-kubernetes-lab) | Docker, Kubernetes and Helm, then Amazon EKS |
