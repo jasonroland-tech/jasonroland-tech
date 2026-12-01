@@ -47,8 +47,8 @@ Building the same company's platform on AWS, from the account foundation to migr
 | # | Project | Focus |
 | --- | --- | --- |
 | 1 | [aws-landing-zone](https://github.com/jasonroland-tech/aws-landing-zone) ✅ | Organizations, SCPs, org CloudTrail and Okta sign in, in Terraform |
-| 2 | [aws-app-platform](https://github.com/jasonroland-tech/aws-app-platform) | Two AZ VPC, ECS Fargate behind an ALB with WAF, Multi AZ RDS |
-| 3 | [aws-cicd-oidc](https://github.com/jasonroland-tech/aws-cicd-oidc) | GitHub Actions to ECS with OIDC and no stored keys |
+| 2 | [aws-app-platform](https://github.com/jasonroland-tech/aws-app-platform) ✅ | Two AZ VPC, ECS Fargate behind an ALB with WAF, Multi AZ RDS |
+| 3 | [aws-cicd-oidc](https://github.com/jasonroland-tech/aws-cicd-oidc) | GitHub Actions to ECS with OIDC and no stored keys, then Terraform through a pull request pipeline |
 | 4 | [docker-kubernetes-lab](https://github.com/jasonroland-tech/docker-kubernetes-lab) | Docker, Kubernetes and Helm, then Amazon EKS |
 | 5 | [aws-ssm-linux-ops](https://github.com/jasonroland-tech/aws-ssm-linux-ops) | Linux and Windows fleet operations with Systems Manager |
 | 6 | [aws-observability-dr](https://github.com/jasonroland-tech/aws-observability-dr) | Alarms, backups, restore testing and a cost review that cuts the bill |
